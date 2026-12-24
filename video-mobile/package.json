@@ -1,0 +1,9 @@
+{
+  "name": "scoutvia-video-mobile",
+  "version": "1.0.0",
+  "description": "Scoutvia Video – YouTube biznis videi, aplikacija za Android tablet i telefon",
+  "private": true,
+  "scripts": { "sync": "cap sync android", "android": "cap open android" },
+  "dependencies": { "@capacitor/android": "^8.6.2", "@capacitor/core": "^8.6.2" },
+  "devDependencies": { "@capacitor/cli": "^8.6.2" }
+}

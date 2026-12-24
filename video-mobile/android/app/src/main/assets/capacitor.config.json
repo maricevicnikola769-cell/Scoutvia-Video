@@ -1,0 +1,13 @@
+{
+	"appId": "rs.scoutvia.video",
+	"appName": "Scoutvia Video",
+	"webDir": "www",
+	"android": {
+		"backgroundColor": "#0b2a5b"
+	},
+	"server": {
+		"url": "https://scoutvia-b9661.web.app/video.html",
+		"cleartext": false,
+		"errorPath": "offline.html"
+	}
+}
